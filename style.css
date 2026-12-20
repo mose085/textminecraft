@@ -586,7 +586,7 @@ ul {
         left: 50%;
         width: 1480px;
         height: 880px;
-        transform: translate(-50%, -50%) rotate(90deg) scale(0.5);
+        transform: translate(-50%, -50%) rotate(90deg) scale(0.42);
         transform-origin: center;
     }
 
